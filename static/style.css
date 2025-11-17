@@ -1,0 +1,50 @@
+/* Background */
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+/* Glass Effect */
+.glass {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(10px);
+}
+
+/* Heading */
+.title {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #00eaff;
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #cce7ff;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #00d4ff;
+    color: #003344;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #00b0d1;
+    box-shadow: 0 0 15px #00eaff;
+}
+
+/* Cards */
+.card {
+    animation: fadeIn 0.7s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
